@@ -1,0 +1,35 @@
+{
+  "header": {
+    "brand": "KaraokeBox",
+    "searchPlaceholder": "Search songs...",
+    "profile": "Profile",
+    "login": "Login",
+    "logout": "Logout",
+    "playlist": "Playlist",
+    "song": "Song"
+  },
+  "playlist": {
+    "yourPlaylists": "Your Karaoke Playlists",
+    "choosePlaylist": "Choose a playlist and start your karaoke experience!",
+    "songs": "Songs",
+    "searchPlaceholder": "Search song...",
+    "filter": "Filter"
+  },
+  "player": {
+    "noLyrics": "No lyrics found.",
+    "play": "Play",
+    "pause": "Pause",
+    "fullscreen": "Fullscreen"
+  },
+  "common": {
+    "loading": "Loading...",
+    "noResults": "No results",
+    "pleaseLogin": "Please log in.",
+    "queue": "Queue",
+    "nextSong": "Next Song",
+    "favorites": "Favorites",
+    "recentlyPlayed": "Recently Played",
+    "addFavorite": "Add to favorites",
+    "removeFavorite": "Remove from favorites"
+  }
+}

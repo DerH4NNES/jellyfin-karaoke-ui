@@ -1,0 +1,24 @@
+{
+  "header": {
+    "brand": "KaraokeBox",
+    "searchPlaceholder": "Suche Songs...",
+    "profile": "Profil",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "playlist": {
+    "yourPlaylists": "Deine Karaoke-Playlists",
+    "choosePlaylist": "Wähle eine Playlist aus und starte dein Karaoke-Erlebnis!",
+    "songs": "Songs",
+    "searchPlaceholder": "Song suchen...",
+    "filter": "Filter"
+  },
+  "player": {
+    "noLyrics": "Keine Lyrics gefunden."
+  },
+  "common": {
+    "loading": "Laden...",
+    "noResults": "Keine Treffer",
+    "pleaseLogin": "Bitte einloggen."
+  }
+}
